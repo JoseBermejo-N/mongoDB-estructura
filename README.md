@@ -1,56 +1,55 @@
-# mongoDB-estructura
-# TascaS2.03
-MongoDB 
+# TascaS2.03 — MongoDB
 
-Exercises to learn NoSQL Document Database Design, Schema Validation, and Data Modeling using MongoDB Collections, Embedded Documents, References & JSON Schemas
+NoSQL modeling practice using collections, embedded arrays, and document references for an optics store.
 
-# MongoDB NoSQL Database Design
-Welcome to my MongoDB database learning repository! This space is dedicated to collecting practical exercises, document schemas, and data models regarding NoSQL Database Design that I develop as I progress through my training by ITAcademy.
+## Environment
 
-## 🚀 Development Environment
-- **Database Server:** MongoDB (Community Server)
-- **Design & Administration Tool:** MongoDB Compass
-- **Database Shell:** MongoDB Shell (`mongosh`)
-- **Editor:** Visual Studio Code
+- MongoDB Community Server
+- MongoDB Compass
+- MongoDB Database Tools (`mongoimport`)
+- Visual Studio Code
 
-## 📂 Repository Structure
-The project is currently focused on the foundational NoSQL database designs corresponding to **Nivel 1**. Higher difficulty levels will be added as they are completed.
+## Structure
 
-### 📌 Nivel 1
-- **optica_cliente/** : Document-oriented database model for the "Cul d'Ampolla" optics store, structured from the **Customer View** and **Glasses View**
-  - `cul_d_ampolla.clientes.js` / `.json` : Script and JSON schema defining the collection structure, validation rules, and sample data population.
+### Nivel 1
 
-  - `cul_d_ampolla.gafas.js` / `.json` : Script and JSON schema defining the collection structure, validation rules, and sample data population.
+- `ejercicio1/` (customer perspective):
+  - `cul_de_ampolla_ej1.clientes.json`: buyer profile, address, referral ID, and embedded `compras` items.
+  - `cul_de_ampolla_ej1.proveedores.json`: vendor tax ID, address, phone, and fax.
+  - `cul_de_ampolla_ej1.gafas.json`: base eyewear items with `proveedor_id`.
+  - `cul_de_ampolla_ej1.empleados.json`: seller names.
+- `ejercicio2/` (glasses perspective):
+  - `cul_de_ampolla_ej2.clientes.json`: buyer profile, address, and referral ID.
+  - `cul_de_ampolla_ej2.proveedores.json`: vendor tax ID, address, phone, and fax.
+  - `cul_de_ampolla_ej2.gafas.json`: eyewear items with `nombre_proveedor` and embedded `comprado_por` sales.
+  - `cul_de_ampolla_ej2.empleados.json`: seller names.
 
-### ⏳ Nivel 2 & Nivel 3
-- *Work in Progress* 🛠️: Advanced NoSQL schemas, complex aggregations, and multi-collection modeling exercises will be uploaded here upon completion.
+### Nivel 2 & Nivel 3
 
-## 🛠️ How to Run This Project
-To set up, inspect, and test these databases, you will need a running MongoDB instance and administration tools like **MongoDB Compass**. Follow these steps to execute the code:
+Reserved for upcoming exercises.
 
-1. **Clone this repository:** Navigate to your local projects directory and clone the repository:
-   ```bash
-   git clone https://github.com/JoseBermejo-N/mongoDB-estructura.git
-   cd mongoDB-estructura
-   ```
-2. **Open MongoDB Compass:** Connect to your local (`mongodb://localhost:27017`) or remote MongoDB server instance.
-3. **Create Database & Collections:**
-   - Create a new database (e.g., `optica`).
-   - Create the corresponding collections (`clientes` or `gafas`).
-4. **Import Data & Schemas:**
-   - Select the target collection in MongoDB Compass, click **Add Data -> Import JSON or CSV file**, and select the `.json` files from their respective folders.
-   - *(Optional)* Apply the JSON Schema validation rules in the **Validation** tab of each collection.
+## Usage
 
-Alternatively, you can run the scripts or import files directly via the terminal:
+1. Clone your repo locally and open its folder.
+2. Start MongoDB locally and create `optica_ej1` or `optica_ej2` with `clientes`, `proveedores`, `gafas`, and `empleados`.
+3. Load each JSON array through Compass (**Add Data**) or via terminal:
 
-1. **Using `mongoimport` (for `.json` data files):**
-   ```bash
-   mongoimport --db optica --collection clientes --file ruta/al/proyecto/cul_d_ampolla.clientes.json --jsonArray
-   ```
-2. **Using `mongosh` (for `.js` scripts):**
-   ```bash
-   mongosh
-   load("C:/ruta/al/proyecto/cul_d_ampolla.clientes.js")
+```bash
+mongoimport --db optica_ej1 --collection clientes --file ejercicio1/cul_de_ampolla_ej1.clientes.json --jsonArray
+mongoimport --db optica_ej1 --collection proveedores --file ejercicio1/cul_de_ampolla_ej1.proveedores.json --jsonArray
+mongoimport --db optica_ej1 --collection gafas --file ejercicio1/cul_de_ampolla_ej1.gafas.json --jsonArray
+mongoimport --db optica_ej1 --collection empleados --file ejercicio1/cul_de_ampolla_ej1.empleados.json --jsonArray
+```
+
+For the second view, use `optica_ej2`, folder `ejercicio2/`, and `_ej2` in each filename:
+
+```bash
+mongoimport --db optica_ej2 --collection clientes --file ejercicio2/cul_de_ampolla_ej2.clientes.json --jsonArray
+mongoimport --db optica_ej2 --collection proveedores --file ejercicio2/cul_de_ampolla_ej2.proveedores.json --jsonArray
+mongoimport --db optica_ej2 --collection gafas --file ejercicio2/cul_de_ampolla_ej2.gafas.json --jsonArray
+mongoimport --db optica_ej2 --collection empleados --file ejercicio2/cul_de_ampolla_ej2.empleados.json --jsonArray
+```
+
    ```
 
 Jose - [@JoseBermejo-N](https://github.com/JoseBermejo-N)
