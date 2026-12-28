@@ -1,0 +1,22 @@
+[{
+  "_id": {
+    "$oid": "6b32d65871250a1f0beb7024"
+  },
+  "marca": "RayBan",
+  "tipo_montura": "Pasta",
+  "precio": 133,
+  "proveedor_id": {
+    "$oid": "6b32d4f671250a1f0beb701d"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b32daf071250a1f0beb702b"
+  },
+  "marca": "RayBan",
+  "tipo_montura": "Metálica",
+  "precio": 175,
+  "proveedor_id": {
+    "$oid": "6b32d4f671250a1f0beb701d"
+  }
+}]

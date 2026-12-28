@@ -1,0 +1,96 @@
+[{
+  "_id": {
+    "$oid": "6b32da0b71250a1f0beb7028"
+  },
+  "nombre": "Jose",
+  "apellidos": "Bermejo Navarro",
+  "direccion": {
+    "calle": "Rupert Lladó",
+    "numero": "32",
+    "piso": "2",
+    "puerta": "A",
+    "ciudad": "Sant Feliu de Llobregat",
+    "codigo_postal": "08980",
+    "pais": "España"
+  },
+  "telefono": "659659659",
+  "email": "bermejo@test.com",
+  "fecha_registro": {
+    "$date": "2023-09-23T11:30:00.000Z"
+  },
+  "recomendado_por_id": null,
+  "compras": [
+    {
+      "gafas_id": {
+        "$oid": "6b32d65871250a1f0beb7024"
+      },
+      "marca": "RayBan",
+      "tipo_montura": "Pasta",
+      "color_montura": "Negra",
+      "graduacion": {
+        "L": 1.25,
+        "R": 2
+      },
+      "color_cristal": {
+        "L": "transparente",
+        "R": "transparente"
+      },
+      "precio_venta": 133,
+      "fecha_venta": {
+        "$date": "2023-09-25T11:30:00.000Z"
+      },
+      "empleado_id": {
+        "$oid": "6b32d59871250a1f0beb7021"
+      }
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b32dbe771250a1f0beb702e"
+  },
+  "nombre": "Marta",
+  "apellidos": "García López",
+  "direccion": {
+    "calle": "Industria",
+    "numero": "45",
+    "piso": "3",
+    "puerta": "B",
+    "ciudad": "Barcelona",
+    "codigo_postal": "08025",
+    "pais": "España"
+  },
+  "telefono": "600123456",
+  "email": "marta@test.com",
+  "fecha_registro": {
+    "$date": "2023-10-15T10:30:00.000Z"
+  },
+  "recomendado_por_id": {
+    "$oid": "6b32da0b71250a1f0beb7028"
+  },
+  "compras": [
+    {
+      "gafas_id": {
+        "$oid": "6b32daf071250a1f0beb702b"
+      },
+      "marca": "RayBan",
+      "tipo_montura": "Metálica",
+      "color_montura": "Dorada",
+      "graduacion": {
+        "L": -1.5,
+        "R": -2
+      },
+      "color_cristal": {
+        "L": "transparente",
+        "R": "transparente"
+      },
+      "precio_venta": 175,
+      "fecha_venta": {
+        "$date": "2023-10-17T16:30:00.000Z"
+      },
+      "empleado_id": {
+        "$oid": "6b32d59871250a1f0beb7021"
+      }
+    }
+  ]
+}]

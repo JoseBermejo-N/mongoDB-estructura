@@ -1,0 +1,18 @@
+[{
+  "_id": {
+    "$oid": "6b32d4f671250a1f0beb701d"
+  },
+  "nombre": "Todogafas SL",
+  "nif": "B12345678",
+  "direccion": {
+    "calle": "Industria",
+    "numero": "12",
+    "piso": "2",
+    "puerta": "B",
+    "ciudad": "Barcelona",
+    "codigo_postal": "08025",
+    "pais": "España"
+  },
+  "telefono": "934445566",
+  "fax": "934445567"
+}]
